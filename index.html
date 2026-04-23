@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scrimbly Studios</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h1>Welcome to Scrimbly Studios</h1>
+  <button onclick="startSite()">▶ Enter Site</button>
+
+  <audio id="bgm" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function startSite() {
+      document.getElementById("bgm").play();
+      document.querySelector("button").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
